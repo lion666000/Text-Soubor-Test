@@ -1,0 +1,4 @@
+Napiš dekodér morseovy abecedy.
+V příloze je soubor se zprávou.
+Program vezme text z klávesnice a zapíše ho do souboru pomocí Morseovy abecedy.
+Je potřeba oddělit jednotlivé znaky a slova.

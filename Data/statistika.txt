@@ -1,0 +1,21 @@
+Celkový počet slov : 110
+
+Průměrná délka slova : 5
+
+
+Nejdelší slovo/a :
+    klávesnice
+    vzdálenost
+    bezpečnost
+
+Nejkratší slovo/a : 
+    les
+    dům
+    myš
+    síť
+    den
+    noc
+    čas
+    trh
+    sýr
+    čaj

@@ -1,0 +1,1 @@
+[Napiš ******* morseovy abecedy., V příloze je ****** se zprávou., Program vezme text z klávesnice a zapíše ho do ******u pomocí Morseovy abecedy., ** potřeba oddělit jednotlivé znaky a slova.]
